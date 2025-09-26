@@ -1,2 +1,2 @@
 # Laboratorio-Bortone
-Buen trabajo
+Ingeniero Químico |  Científico de Datos 
